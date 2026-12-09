@@ -1,7 +1,7 @@
 ﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
     <PropertyGroup>
         <ProjectGuid>{B62CC64D-8B42-4BF6-98BF-575769C693DD}</ProjectGuid>
-        <ProjectVersion>20.4</ProjectVersion>
+        <ProjectVersion>20.5</ProjectVersion>
         <FrameworkType>FMX</FrameworkType>
         <Base>True</Base>
         <Config Condition="'$(Config)'==''">Debug</Config>
@@ -185,7 +185,7 @@
         <Icon_MainIcon>$(BDS)\bin\delphi_PROJECTICON.ico</Icon_MainIcon>
         <Icns_MainIcns>$(BDS)\bin\delphi_PROJECTICNS.icns</Icns_MainIcns>
         <SanitizedProjectName>READCOM_App</SanitizedProjectName>
-        <DCC_UnitSearchPath>..\modules\.dcp;..\modules\.dcu;..\modules;..\modules\.bpl;..\modules\object-debugger-for-firemonkey\DemoDesktop;..\modules\object-debugger-for-firemonkey\DemoMobile;..\modules\object-debugger-for-firemonkey;..\modules\object-debugger-for-firemonkey\Test;..\modules\readcom.core.delphi\Source\Factories;..\modules\readcom.core.delphi\Source\Models;..\modules\readcom.core.delphi\Source\Resources;..\modules\readcom.core.delphi\Source\Views\Dialogs;..\modules\readcom.core.delphi\Source\Views\Options;..\modules\readcom.core.delphi\Source\Views\Prompts;..\modules\readcom.core.delphi\Source\Views\StoryItems;..\modules\zoomicon.generics.delphi\Source\Collections;..\modules\zoomicon.generics.delphi\Source\Factories;..\modules\zoomicon.generics.delphi\Source\Functors;..\modules\zoomicon.generics.delphi\Test;..\modules\zoomicon.helpers.fmx.delphi\Source;..\modules\zoomicon.helpers.rtl.delphi\Source;..\modules\zoomicon.introspection.fmx.delphi\Demo;..\modules\zoomicon.introspection.fmx.delphi\Source;..\modules\zoomicon.manipulation.fmx.delphi\Source;..\modules\zoomicon.media.fmx.delphi\Demo\Views;..\modules\zoomicon.media.fmx.delphi\Source;..\modules\zoomicon.zui.fmx.delphi\Demo;..\modules\zoomicon.zui.fmx.delphi\Source;..\modules\readcom.core.delphi\Source\App;..\modules\readcom.core.delphi\Source\Views;..\modules\readcom.core.delphi\Demo;..\modules\readcom.core.delphi\Demo\Views\Dialogs;..\modules\readcom.core.delphi\Source\Registration;..\modules\zoomicon.manipulation.fmx.delphi\Source\Registration;modules\.dcp;modules\.dcu;modules;modules\object-debugger-for-firemonkey\DemoDesktop;modules\object-debugger-for-firemonkey\DemoMobile;modules\object-debugger-for-firemonkey;modules\object-debugger-for-firemonkey\Test;modules\readcom.core.delphi\Demo;modules\readcom.core.delphi\Demo\Views\Dialogs;modules\readcom.core.delphi\Source\App;modules\readcom.core.delphi\Source\Factories;modules\readcom.core.delphi\Source\Models;modules\readcom.core.delphi\Source\Registration;modules\readcom.core.delphi\Source\Resources;modules\readcom.core.delphi\Source\Views\Dialogs;modules\readcom.core.delphi\Source\Views\Options;modules\readcom.core.delphi\Source\Views\Prompts;modules\readcom.core.delphi\Source\Views;modules\readcom.core.delphi\Source\Views\StoryItems;modules\zoomicon.generics.delphi\Source\Collections;modules\zoomicon.generics.delphi\Source\Factories;modules\zoomicon.generics.delphi\Source\Functors;modules\zoomicon.generics.delphi\Test;modules\zoomicon.helpers.fmx.delphi\Source;modules\zoomicon.helpers.rtl.delphi\Source;modules\zoomicon.introspection.fmx.delphi\Demo;modules\zoomicon.introspection.fmx.delphi\Source;modules\zoomicon.manipulation.fmx.delphi\Source\Registration;modules\zoomicon.manipulation.fmx.delphi\Source;modules\zoomicon.media.fmx.delphi\Demo\Views;modules\zoomicon.media.fmx.delphi\Source;modules\zoomicon.zui.fmx.delphi\Demo;modules\zoomicon.zui.fmx.delphi\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_UnitSearchPath>..\modules\.dcp;..\modules\.dcu;..\modules;..\modules\.bpl;..\modules\object-debugger-for-firemonkey\DemoDesktop;..\modules\object-debugger-for-firemonkey\DemoMobile;..\modules\object-debugger-for-firemonkey;..\modules\object-debugger-for-firemonkey\Test;..\modules\readcom.core.delphi\Source\Factories;..\modules\readcom.core.delphi\Source\Models;..\modules\readcom.core.delphi\Source\Resources;..\modules\readcom.core.delphi\Source\Views\Dialogs;..\modules\readcom.core.delphi\Source\Views\Options;..\modules\readcom.core.delphi\Source\Views\Prompts;..\modules\readcom.core.delphi\Source\Views\StoryItems;..\modules\zoomicon.generics.delphi\Source\Collections;..\modules\zoomicon.generics.delphi\Source\Factories;..\modules\zoomicon.generics.delphi\Source\Functors;..\modules\zoomicon.generics.delphi\Test;..\modules\zoomicon.helpers.fmx.delphi\Source;..\modules\zoomicon.helpers.rtl.delphi\Source;..\modules\zoomicon.introspection.fmx.delphi\Demo;..\modules\zoomicon.introspection.fmx.delphi\Source;..\modules\zoomicon.manipulation.fmx.delphi\Source;..\modules\zoomicon.media.fmx.delphi\Demo\Views;..\modules\zoomicon.media.fmx.delphi\Source;..\modules\zoomicon.zui.fmx.delphi\Demo;..\modules\zoomicon.zui.fmx.delphi\Source;..\modules\readcom.core.delphi\Source\App;..\modules\readcom.core.delphi\Source\Views;..\modules\readcom.core.delphi\Demo;..\modules\readcom.core.delphi\Demo\Views\Dialogs;..\modules\readcom.core.delphi\Source\Registration;..\modules\zoomicon.manipulation.fmx.delphi\Source\Registration;modules\.dcp;modules\.dcu;modules;modules\github_com_birbilis_object-debugger-for-firemonkey\DemoDesktop;modules\github_com_birbilis_object-debugger-for-firemonkey\DemoMobile;modules\github_com_birbilis_object-debugger-for-firemonkey;modules\github_com_birbilis_object-debugger-for-firemonkey\Test;modules\github_com_zoomicon_readcom_core_delphi\Demo;modules\github_com_zoomicon_readcom_core_delphi\Demo\Views\Dialogs;modules\github_com_zoomicon_readcom_core_delphi;modules\github_com_zoomicon_readcom_core_delphi\Source\App;modules\github_com_zoomicon_readcom_core_delphi\Source\Factories;modules\github_com_zoomicon_readcom_core_delphi\Source\Models;modules\github_com_zoomicon_readcom_core_delphi\Source;modules\github_com_zoomicon_readcom_core_delphi\Source\Registration;modules\github_com_zoomicon_readcom_core_delphi\Source\Resources;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Dialogs;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Options;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\Prompts;modules\github_com_zoomicon_readcom_core_delphi\Source\Views;modules\github_com_zoomicon_readcom_core_delphi\Source\Views\StoryItems;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Collections;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Factories;modules\github_com_zoomicon_zoomicon_generics_delphi\Source\Functors;modules\github_com_zoomicon_zoomicon_generics_delphi\Source;modules\github_com_zoomicon_zoomicon_generics_delphi\Test;modules\github_com_zoomicon_zoomicon_helpers_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_helpers_rtl_delphi\Source;modules\github_com_zoomicon_zoomicon_introspection_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_introspection_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_manipulation_fmx_delphi\Source\Registration;modules\github_com_zoomicon_zoomicon_manipulation_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Demo\Views;modules\github_com_zoomicon_zoomicon_media_fmx_delphi\Source;modules\github_com_zoomicon_zoomicon_zui_fmx_delphi\Demo;modules\github_com_zoomicon_zoomicon_zui_fmx_delphi\Source;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
         <DCC_Define>SKIA;$(DCC_Define)</DCC_Define>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base_Android)'!=''">
@@ -298,15 +298,13 @@
         <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
         <BT_BuildType>Debug</BT_BuildType>
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
-        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities;FileVersion=1.1.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.$(MSBuildProjectName);ProductName=READ-COM: Reading Communities;ProductVersion=0.5.1.0;Comments=</VerInfo_Keys>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=0.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=;ProductName=;ProductVersion=0.0.0.0;Comments=</VerInfo_Keys>
         <VerInfo_Locale>1033</VerInfo_Locale>
         <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
         <UWP_DelphiLogo44>READCOM_App\LaunchGen\UWP_DelphiLogo44.png</UWP_DelphiLogo44>
         <UWP_DelphiLogo150>READCOM_App\LaunchGen\UWP_DelphiLogo150.png</UWP_DelphiLogo150>
         <AppDPIAwarenessMode>none</AppDPIAwarenessMode>
         <VerInfo_MajorVer>0</VerInfo_MajorVer>
-        <VerInfo_MinorVer>7</VerInfo_MinorVer>
-        <VerInfo_Release>6</VerInfo_Release>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base_Win64)'!=''">
@@ -314,15 +312,13 @@
         <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;$(DCC_Namespace)</DCC_Namespace>
         <BT_BuildType>Debug</BT_BuildType>
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
-        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities;FileVersion=1.1.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=com.embarcadero.$(MSBuildProjectName);ProductName=READ-COM: Reading Communities;ProductVersion=0.5.2.0;Comments=</VerInfo_Keys>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=0.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProgramID=;ProductName=;ProductVersion=0.0.0.0;Comments=</VerInfo_Keys>
         <VerInfo_Locale>1033</VerInfo_Locale>
         <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
         <UWP_DelphiLogo44>READCOM_App\LaunchGen\UWP_DelphiLogo44.png</UWP_DelphiLogo44>
         <UWP_DelphiLogo150>READCOM_App\LaunchGen\UWP_DelphiLogo150.png</UWP_DelphiLogo150>
         <AppDPIAwarenessMode>none</AppDPIAwarenessMode>
         <VerInfo_MajorVer>0</VerInfo_MajorVer>
-        <VerInfo_MinorVer>7</VerInfo_MinorVer>
-        <VerInfo_Release>1</VerInfo_Release>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base_WinARM64EC)'!=''">
@@ -389,23 +385,19 @@
         <DCC_RemoteDebug>false</DCC_RemoteDebug>
         <AppDPIAwarenessMode>PerMonitorV2</AppDPIAwarenessMode>
         <VerInfo_Locale>1033</VerInfo_Locale>
-        <VerInfo_MajorVer>0</VerInfo_MajorVer>
-        <VerInfo_MinorVer>7</VerInfo_MinorVer>
+        <VerInfo_MinorVer>3</VerInfo_MinorVer>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
-        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities;FileVersion=0.7.7.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.1.0.0;Comments=</VerInfo_Keys>
-        <VerInfo_Release>7</VerInfo_Release>
+        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities App (32-bit Debug);FileVersion=1.3.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.3.0.0;Comments=</VerInfo_Keys>
         <DCC_MapFile>3</DCC_MapFile>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Cfg_1_Win64)'!=''">
         <AppDPIAwarenessMode>PerMonitorV2</AppDPIAwarenessMode>
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
         <VerInfo_Locale>1033</VerInfo_Locale>
-        <VerInfo_MajorVer>0</VerInfo_MajorVer>
-        <VerInfo_MinorVer>7</VerInfo_MinorVer>
+        <VerInfo_MinorVer>3</VerInfo_MinorVer>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
-        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities;FileVersion=1.1.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.1.0.0;Comments=</VerInfo_Keys>
-        <VerInfo_Release>7</VerInfo_Release>
+        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities App (64-bit Debug);FileVersion=1.3.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.3.0.0;Comments=</VerInfo_Keys>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Cfg_2)'!=''">
         <DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
@@ -491,15 +483,13 @@
         <AppDPIAwarenessMode>PerMonitorV2</AppDPIAwarenessMode>
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
         <VerInfo_Locale>1033</VerInfo_Locale>
-        <VerInfo_MajorVer>0</VerInfo_MajorVer>
-        <VerInfo_MinorVer>7</VerInfo_MinorVer>
+        <VerInfo_MinorVer>3</VerInfo_MinorVer>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
-        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities;FileVersion=1.1.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.1.0.0;Comments=</VerInfo_Keys>
+        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities App (32-bit Release);FileVersion=1.3.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.3.0.0;Comments=</VerInfo_Keys>
         <PF_UWPPublisher>CN=E1504C07-F970-414E-A706-87A64B47C12B</PF_UWPPublisher>
         <PF_UWPPackageName>17029Zoomicon.READ-COMReadingCommunities</PF_UWPPackageName>
         <PF_UWPPackageDisplayName>READ-COM: Reading Communities</PF_UWPPackageDisplayName>
         <PF_UWPPublisherDisplayName>Zoomicon</PF_UWPPublisherDisplayName>
-        <VerInfo_Release>7</VerInfo_Release>
         <PF_UWPDistributionType>Store</PF_UWPDistributionType>
         <BT_BuildType>AppStore</BT_BuildType>
     </PropertyGroup>
@@ -507,11 +497,9 @@
         <AppDPIAwarenessMode>PerMonitorV2</AppDPIAwarenessMode>
         <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
         <VerInfo_Locale>1033</VerInfo_Locale>
-        <VerInfo_MajorVer>0</VerInfo_MajorVer>
-        <VerInfo_MinorVer>7</VerInfo_MinorVer>
+        <VerInfo_MinorVer>3</VerInfo_MinorVer>
         <VerInfo_PreRelease>true</VerInfo_PreRelease>
-        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities;FileVersion=1.1.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.1.0.0;Comments=</VerInfo_Keys>
-        <VerInfo_Release>7</VerInfo_Release>
+        <VerInfo_Keys>CompanyName=Zoomicon;FileDescription=READ-COM: Reading Communities App (64-bit Release);FileVersion=1.3.0.0;InternalName=READCOM_App;LegalCopyright=Zoomicon;LegalTrademarks=;OriginalFilename=;ProgramID=com.zoomicon.readcom.app;ProductName=READ-COM: Reading Communities;ProductVersion=1.3.0.0;Comments=</VerInfo_Keys>
         <PF_UWPPublisher>CN=E1504C07-F970-414E-A706-87A64B47C12B</PF_UWPPublisher>
         <PF_UWPPackageName>17029Zoomicon.READ-COMReadingCommunities</PF_UWPPackageName>
         <PF_UWPPackageDisplayName>READ-COM: Reading Communities</PF_UWPPackageDisplayName>
